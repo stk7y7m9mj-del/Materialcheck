@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "gegenstaende": [
+    {
+      "id": "rucksack",
+      "name": "Sanitätsrucksack",
+      "container": [
+        {
+          "id": "fach-1",
+          "name": "Beispielcontainer (bitte ersetzen)",
+          "artikel": [
+            {
+              "id": "artikel-1",
+              "name": "Beispielartikel (keine verbindliche Soll-Liste)",
+              "soll": 2
+            },
+            {
+              "id": "artikel-2",
+              "name": "Weiterer Beispielartikel",
+              "soll": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schrank",
+      "name": "Sanitätsschrank",
+      "container": [
+        {
+          "id": "fach-1",
+          "name": "Beispielcontainer (bitte ersetzen)",
+          "artikel": [
+            {
+              "id": "artikel-1",
+              "name": "Beispielartikel (keine verbindliche Soll-Liste)",
+              "soll": 2
+            },
+            {
+              "id": "artikel-2",
+              "name": "Weiterer Beispielartikel",
+              "soll": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sauerstoff",
+      "name": "Sauerstofftasche",
+      "container": [
+        {
+          "id": "fach-1",
+          "name": "Beispielcontainer (bitte ersetzen)",
+          "artikel": [
+            {
+              "id": "artikel-1",
+              "name": "Beispielartikel (keine verbindliche Soll-Liste)",
+              "soll": 2
+            },
+            {
+              "id": "artikel-2",
+              "name": "Weiterer Beispielartikel",
+              "soll": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mzf",
+      "name": "MZF",
+      "container": [
+        {
+          "id": "fach-1",
+          "name": "Beispielcontainer (bitte ersetzen)",
+          "artikel": [
+            {
+              "id": "artikel-1",
+              "name": "Beispielartikel (keine verbindliche Soll-Liste)",
+              "soll": 2
+            },
+            {
+              "id": "artikel-2",
+              "name": "Weiterer Beispielartikel",
+              "soll": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
