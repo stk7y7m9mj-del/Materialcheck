@@ -569,6 +569,54 @@
           ]
         }
       ]
+    },
+    {
+      "id": "o2-tasche",
+      "name": "Sauerstofftasche",
+      "container": [
+        {
+          "id": "container-01",
+          "name": "Hauptfach",
+          "artikel": [
+            {
+              "id": "artikel-01-01",
+              "name": "O2-Flasche, 1l",
+              "soll": 200,
+              "einheit": "bar"
+            },
+            {
+              "id": "artikel-01-02",
+              "name": "Sauerstoffmaske Erwachsene",
+              "soll": 1,
+              "einheit": "STK"
+            },
+            {
+              "id": "artikel-01-03",
+              "name": "Sauerstoffmaske Kind",
+              "soll": 1,
+              "einheit": "STK"
+            },
+            {
+              "id": "artikel-01-04",
+              "name": "Sauerstoffbrille",
+              "soll": 1,
+              "einheit": "STK"
+            },
+            {
+              "id": "artikel-01-05",
+              "name": "Sauerstoffschlauch",
+              "soll": 1,
+              "einheit": "STK"
+            },
+            {
+              "id": "artikel-01-06",
+              "name": "Hyperventilationsmaske",
+              "soll": 1,
+              "einheit": "STK"
+            },
+          ]
+        }
+      ]
     }
   ]
 }
