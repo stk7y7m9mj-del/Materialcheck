@@ -580,7 +580,7 @@
           "artikel": [
             {
               "id": "artikel-01-01",
-              "name": "O2-Flasche, 1l",
+              "name": "O2-Flasche, 1l, 200 bar",
               "soll": 200,
               "einheit": "bar"
             },
